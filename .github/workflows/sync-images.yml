@@ -1,0 +1,42 @@
+name: Sync product images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-images.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download images from live site
+        run: |
+          set -e
+          mkdir -p assets/variants
+          base="https://vestra-garments-store-b722pq.freebuff.site"
+          for n in hero overshirt dress tee sweater jacket hoodie trousers tote coat blazer kids-tee cap; do
+            curl -fsSL "$base/assets/$n.jpg" -o "assets/$n.jpg"
+          done
+          for n in blazer-clay blazer-noir cap-clay cap-ink coat-ink dress-noir dress-olive hoodie-ink hoodie-sand jacket-washed-black kids-tee-cream overshirt-charcoal overshirt-sage sweater-ink sweater-taupe tee-ink tee-terracotta tote-noir trousers-ink trousers-olive; do
+            curl -fsSL "$base/assets/variants/$n.jpg" -o "assets/variants/$n.jpg"
+          done
+          ls -la assets assets/variants
+
+      - name: Commit images to repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Add product images (13 main + 20 colour variants)"
+            git push
+          fi
