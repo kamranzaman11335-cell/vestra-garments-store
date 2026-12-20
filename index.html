@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vestra — Modern Garments for Everyday Style</title>
+  <meta name="description" content="Vestra is a modern garments store with curated clothing for men, women and kids. Timeless fabrics, fair prices and free shipping over $100.">
+  <meta name="theme-color" content="#f7f2ea">
+  <link rel="preload" as="image" href="assets/hero.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231b1917'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23f7f2ea'%3EV%3C/text%3E%3C/svg%3E">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div class="announce" aria-hidden="true">
+    <div class="announce-track">
+      <span>Free shipping on orders over $100</span><i>&#10022;</i>
+      <span>New season drop — AW &rsquo;26</span><i>&#10022;</i>
+      <span>30-day easy returns</span><i>&#10022;</i>
+      <span>Free shipping on orders over $100</span><i>&#10022;</i>
+      <span>New season drop — AW &rsquo;26</span><i>&#10022;</i>
+      <span>30-day easy returns</span><i>&#10022;</i>
+      <span>Free shipping on orders over $100</span><i>&#10022;</i>
+      <span>New season drop — AW &rsquo;26</span><i>&#10022;</i>
+      <span>30-day easy returns</span><i>&#10022;</i>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+
+      <a href="#top" class="logo" aria-label="Vestra home">VESTRA<span>.</span></a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#top">Home</a>
+        <a href="#categories">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#features">Why Vestra</a>
+        <a href="#track" data-open-track>Track order</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-btn" id="searchToggle" aria-label="Search products">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        </button>
+        <button class="icon-btn" id="wishlistBtn" aria-label="Open saved items">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg>
+          <span class="count-badge" id="wishCount" hidden>0</span>
+        </button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="count-badge" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal><span class="dot"></span>New Season &middot; Autumn / Winter 2026</p>
+          <h1 data-reveal>Dress well.<br><em>Live bold.</em></h1>
+          <p class="lead" data-reveal>Timeless garments, honest fabrics and cuts made to last. Discover the new season collection — designed for real life, made for every day.</p>
+          <div class="hero-actions" data-reveal>
+            <a href="#shop" class="btn btn-primary">Shop the collection
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#categories" class="btn btn-ghost">Explore collections</a>
+          </div>
+          <div class="hero-stats" data-reveal>
+            <div class="stat"><strong>4.9<span>/5</span></strong><small>Customer rating</small></div>
+            <div class="stat"><strong>2k<span>+</span></strong><small>Happy shoppers</small></div>
+            <div class="stat"><strong>30<span>d</span></strong><small>Easy returns</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-frame">
+            <img src="assets/hero.jpg" width="760" height="1023" alt="Model wearing a cream silk blouse and camel wide-leg trousers from the Vestra new season collection" fetchpriority="high">
+          </div>
+          <div class="float-card float-ship" data-reveal>
+            <span class="float-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+            </span>
+            <span><strong>Free shipping</strong><small>On orders over $100</small></span>
+          </div>
+          <div class="float-card float-tag" data-reveal>
+            <span class="pulse-dot"></span>
+            <span><strong>AW &rsquo;26 Drop</strong><small>Now live</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Timeless Fabrics</span><i>&#10022;</i><span>Ethically Made</span><i>&#10022;</i><span>Everyday Luxury</span><i>&#10022;</i><span>Free Shipping Over $100</span><i>&#10022;</i>
+        <span>Timeless Fabrics</span><i>&#10022;</i><span>Ethically Made</span><i>&#10022;</i><span>Everyday Luxury</span><i>&#10022;</i><span>Free Shipping Over $100</span><i>&#10022;</i>
+        <span>Timeless Fabrics</span><i>&#10022;</i><span>Ethically Made</span><i>&#10022;</i><span>Everyday Luxury</span><i>&#10022;</i><span>Free Shipping Over $100</span><i>&#10022;</i>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Shop by category</p>
+            <h2>Find your <em>perfect fit</em></h2>
+          </div>
+          <p class="section-note">From everyday essentials to statement pieces — explore the wardrobe, curated for every member of the family.</p>
+        </div>
+
+        <div class="cat-grid">
+          <button class="cat-card" data-cat="Women" data-reveal>
+            <img src="assets/dress.jpg" alt="Women's collection — silk wrap dress" loading="lazy" width="640" height="861">
+            <span class="cat-info"><span class="cat-name">Women</span><span class="cat-count">4 pieces</span></span>
+            <span class="cat-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </button>
+          <button class="cat-card" data-cat="Men" data-reveal>
+            <img src="assets/jacket.jpg" alt="Men's collection — classic denim jacket" loading="lazy" width="640" height="861">
+            <span class="cat-info"><span class="cat-name">Men</span><span class="cat-count">4 pieces</span></span>
+            <span class="cat-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </button>
+          <button class="cat-card" data-cat="Kids" data-reveal>
+            <img src="assets/hoodie.jpg" alt="Kids' collection — sage fleece hoodie" loading="lazy" width="640" height="861">
+            <span class="cat-info"><span class="cat-name">Kids</span><span class="cat-count">2 pieces</span></span>
+            <span class="cat-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </button>
+          <button class="cat-card" data-cat="Accessories" data-reveal>
+            <img src="assets/tote.jpg" alt="Accessories collection — tan leather tote bag" loading="lazy" width="640" height="861">
+            <span class="cat-info"><span class="cat-name">Accessories</span><span class="cat-count">2 pieces</span></span>
+            <span class="cat-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="section shop" id="shop">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="dot"></span>The collection</p>
+            <h2>Curated <em>essentials</em></h2>
+          </div>
+          <p class="section-note">Twelve pieces, endless outfits. Every item is made from quality fabric and checked by hand before it reaches you.</p>
+        </div>
+
+        <div class="toolbar" data-reveal>
+          <div class="filters" id="filters" role="group" aria-label="Filter products by category">
+            <button class="pill active" data-filter="All">All</button>
+            <button class="pill" data-filter="Women">Women</button>
+            <button class="pill" data-filter="Men">Men</button>
+            <button class="pill" data-filter="Kids">Kids</button>
+            <button class="pill" data-filter="Accessories">Accessories</button>
+            <button class="pill pill-sale" data-filter="Sale">Sale</button>
+          </div>
+          <div class="toolbar-right">
+            <label class="search-box" for="searchInput">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+              <input type="search" id="searchInput" placeholder="Search products..." autocomplete="off">
+            </label>
+            <label class="sort-box" for="sortSelect">
+              <span class="sr-only">Sort products</span>
+              <select id="sortSelect">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+                <option value="popular">Most Popular</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-bar" data-reveal>
+          <div class="color-filter">
+            <span class="filter-label" id="colorLabel">Colour</span>
+            <div class="color-chips" id="colorFilters" role="group" aria-labelledby="colorLabel">
+              <button class="color-chip active" type="button" data-color="all" aria-pressed="true"><span class="chip-dot chip-all" aria-hidden="true"></span>All</button>
+              <button class="color-chip" type="button" data-color="black" aria-pressed="false"><span class="chip-dot" style="background:#1b1917" aria-hidden="true"></span>Black</button>
+              <button class="color-chip" type="button" data-color="cream" aria-pressed="false"><span class="chip-dot" style="background:#efe8da" aria-hidden="true"></span>White / Cream</button>
+              <button class="color-chip" type="button" data-color="beige" aria-pressed="false"><span class="chip-dot" style="background:#c2a17f" aria-hidden="true"></span>Beige / Tan</button>
+              <button class="color-chip" type="button" data-color="green" aria-pressed="false"><span class="chip-dot" style="background:#6f7f63" aria-hidden="true"></span>Green</button>
+              <button class="color-chip" type="button" data-color="blue" aria-pressed="false"><span class="chip-dot" style="background:#3a506b" aria-hidden="true"></span>Blue</button>
+              <button class="color-chip" type="button" data-color="rust" aria-pressed="false"><span class="chip-dot" style="background:#b96a3d" aria-hidden="true"></span>Rust</button>
+            </div>
+          </div>
+          <div class="filter-selects">
+            <label class="sort-box" for="priceFilter">
+              <span class="sr-only">Filter by price range</span>
+              <select id="priceFilter">
+                <option value="all">Price: Any</option>
+                <option value="0-50">Under $50</option>
+                <option value="50-100">$50 &ndash; $100</option>
+                <option value="100-150">$100 &ndash; $150</option>
+                <option value="150-9999">Over $150</option>
+              </select>
+            </label>
+            <button class="clear-link" type="button" id="resetFilters" hidden>Clear filters</button>
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state" id="shopEmpty" hidden>
+          <div class="empty-icon" aria-hidden="true">&#9906;</div>
+          <h3>No products found</h3>
+          <p>Try a different search or clear the filters to see the full collection.</p>
+          <button class="btn btn-primary" id="clearFilters">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature" data-reveal>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+            </span>
+            <h3>Free &amp; fast shipping</h3>
+            <p>Free delivery on all orders over $100. Dispatched within 24 hours.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/></svg>
+            </span>
+            <h3>30-day easy returns</h3>
+            <p>Not the right fit? Send it back within 30 days, no questions asked.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.6 3 8 7 10 4-2 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>
+            </span>
+            <h3>Secure checkout</h3>
+            <p>Your details stay private. Safe payment at every step.</p>
+          </div>
+          <div class="feature" data-reveal>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-6 3-11 9-13-1 7-4 11-9 13Z"/><path d="M12 21c0-4-2-8-7-9 .5 5 3 8 7 9Z"/><path d="M12 21v-5"/></svg>
+            </span>
+            <h3>Honest fabrics</h3>
+            <p>Natural materials from trusted mills. Kind to skin and planet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo -->
+    <section class="section promo-wrap">
+      <div class="container">
+        <div class="promo" data-reveal>
+          <div class="promo-copy">
+            <p class="eyebrow light"><span class="dot"></span>Limited time</p>
+            <h2>Season Sale<br><em>Up to 30% off</em></h2>
+            <p>Refresh your wardrobe for less. Selected outerwear, knitwear and staples — while stock lasts.</p>
+            <button class="btn btn-light" id="saleBtn">Shop the sale
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="promo-art" aria-hidden="true">
+            <span class="promo-ring ring-1">-30%</span>
+            <span class="promo-ring ring-2">NEW</span>
+            <span class="promo-ring ring-3">SALE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section reviews">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Customer love</p>
+            <h2>Loved by <em>2,000+</em> shoppers</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <figure class="review" data-reveal>
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;The linen overshirt is now my favourite piece. The fabric feels premium and the fit is perfect.&rdquo;</blockquote>
+            <figcaption><span class="avatar">SA</span><span><strong>Sara Ahmed</strong><small>Verified buyer</small></span></figcaption>
+          </figure>
+          <figure class="review" data-reveal>
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;Fast delivery, beautiful packaging, and the wool overcoat looks even better in person.&rdquo;</blockquote>
+            <figcaption><span class="avatar">DK</span><span><strong>Danish Khan</strong><small>Verified buyer</small></span></figcaption>
+          </figure>
+          <figure class="review" data-reveal>
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>&ldquo;Ordered for the whole family. Great quality for the price, and returns were so easy.&rdquo;</blockquote>
+            <figcaption><span class="avatar">AM</span><span><strong>Ayesha Malik</strong><small>Verified buyer</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="news-card" data-reveal>
+          <div class="news-copy">
+            <p class="eyebrow light"><span class="dot"></span>Stay in the loop</p>
+            <h2>Stay ahead of <em>every drop</em></h2>
+            <p>Join the Vestra list for early access to new arrivals, styling tips and members-only offers.</p>
+          </div>
+          <form class="news-form" id="newsForm" novalidate>
+            <label class="sr-only" for="newsEmail">Email address</label>
+            <input type="email" id="newsEmail" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button type="submit" class="btn btn-light">Subscribe</button>
+            <p class="news-msg" id="newsMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">VESTRA<span>.</span></a>
+        <p>Modern garments for everyday life. Designed with care, made to be worn for years.</p>
+        <div class="socials">
+          <a href="#top" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#top" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 8h2.5V4.5H14c-2.2 0-3.5 1.4-3.5 3.6V10H8v3.3h2.5V20H14v-6.7h2.3l.5-3.3H14V8.4c0-.3.1-.4.4-.4Z"/></svg></a>
+          <a href="#top" aria-label="X (Twitter)" title="X"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#shop" data-cat="Women">Women</a>
+        <a href="#shop" data-cat="Men">Men</a>
+        <a href="#shop" data-cat="Kids">Kids</a>
+        <a href="#shop" data-cat="Accessories">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#track" data-open-track>Track your order</a>
+        <a href="#shipping" data-open-info="shipping">Shipping &amp; delivery</a>
+        <a href="#returns" data-open-info="returns">Returns &amp; exchanges</a>
+        <a href="#size-guide" data-open-info="size-guide">Size guide</a>
+        <a href="#faq" data-open-info="faq">FAQ</a>
+        <a href="#contact">Contact us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Reach us</h4>
+        <p>hello@vestra.style</p>
+        <p>+1 (555) 013-2470</p>
+        <p>Mon – Sat, 9am – 6pm</p>
+        <p>Lahore &middot; London &middot; Online</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Vestra. All rights reserved.</p>
+      <p class="footer-legal">
+        <button type="button" data-open-info="privacy">Privacy policy</button>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" data-open-info="terms">Terms of service</button>
+      </p>
+      <p>Demo store — no real payments are taken.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="drawerTitle">Your Bag</h2>
+      <button class="icon-btn" id="closeDrawer" aria-label="Close bag">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-tabs" role="tablist" aria-label="Bag and saved items">
+      <button class="drawer-tab active" data-tab="bag" role="tab" aria-selected="true">Bag <span id="bagTabCount">0</span></button>
+      <button class="drawer-tab" data-tab="saved" role="tab" aria-selected="false">Saved <span id="savedTabCount">0</span></button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot" id="drawerFoot">
+      <div class="sum-row"><span>Subtotal</span><span id="sumSubtotal">$0.00</span></div>
+      <div class="sum-row"><span>Shipping</span><span id="sumShipping">$0.00</span></div>
+      <div class="ship-bar" id="shipBar" hidden aria-hidden="true"><span id="shipBarFill"></span></div>
+      <div class="ship-note" id="shipNote"></div>
+      <div class="sum-row total"><span>Total</span><span id="sumTotal">$0.00</span></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout</button>
+      <p class="demo-note">Demo checkout — no payment is taken.</p>
+    </div>
+  </aside>
+
+  <!-- Checkout -->
+  <div class="co-root" id="coRoot" hidden>
+    <div class="co-backdrop" id="coBackdrop"></div>
+    <div class="co-dialog" id="coDialog" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+      <button class="icon-btn co-close" id="coClose" aria-label="Close checkout">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="co-content" id="coContent"></div>
+    </div>
+  </div>
+
+  <!-- Product detail (quick view) -->
+  <div class="qv-root" id="qvRoot" hidden>
+    <div class="qv-backdrop" id="qvBackdrop"></div>
+    <div class="qv-dialog" id="qvDialog" role="dialog" aria-modal="true" aria-labelledby="qvName">
+      <button class="icon-btn qv-close" id="qvClose" aria-label="Close product details">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="qv-grid" id="qvContent"></div>
+    </div>
+  </div>
+
+  <!-- Order tracking -->
+  <div class="qv-root trk-root" id="trkRoot" hidden>
+    <div class="qv-backdrop" id="trkBackdrop"></div>
+    <div class="qv-dialog trk-dialog" id="trkDialog" role="dialog" aria-modal="true" aria-labelledby="trkTitle">
+      <button class="icon-btn qv-close" id="trkClose" aria-label="Close order tracking">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="trk-content" id="trkContent"></div>
+    </div>
+  </div>
+
+  <!-- Store information: shipping, returns, size guide, FAQ and policies -->
+  <div class="qv-root trk-root info-root" id="infoRoot" hidden>
+    <div class="qv-backdrop" id="infoBackdrop"></div>
+    <div class="qv-dialog trk-dialog info-dialog" id="infoDialog" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+      <button class="icon-btn qv-close" id="infoClose" aria-label="Close information">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="trk-content info-content" id="infoContent"></div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
